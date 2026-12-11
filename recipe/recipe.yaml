@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.2.0"
+  version: "2.2.0"
 
 package:
   name: protovalidate
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/protovalidate/protovalidate-${{ version }}.tar.gz
-  sha256: 4cb9a5065f32abc9baf2cf25c5bd09a139f7dffb7b8692f636a8e3e6883bb9a2
+  sha256: e8c38f212625ee6c2bcc6dc063ca2b68e398d6be1f75849ae74278665ff4b4b3
 
 build:
   number: 0
